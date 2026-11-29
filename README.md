@@ -7,7 +7,7 @@ Data is used in this project derive from 2 sources, Neso energy for energy data 
 
 
 ## Approach
-### Feature engineering, 
+### Feature engineering
 - total_flow : a total of import and export energy
 - demand_sum : a total of demand over great britain
 - day_of_week : a number 0-6 representing each day of week. 0 = Sunday, 1 = Monday and so on.
@@ -55,14 +55,14 @@ pipenv run python web_service.py
 
 
 ## Project structure
-- feature_engineering_day.py : cleaning, preprocessing and feature engineering for new data
-- feature_engineering_trainig.py : same as feature_engineering_day but used for training data as it includes saving method.
-- web_service : Flask web service
-- test_web_service : to test web_service
-- modelling_day.py : training, valiate and test the model.
-- energy_model_weight.joblib : final model
-- Pipfile, Piffle.lock : all libraries, including version neccessary for this project
-- Dockerfile, compose.yaml : container set up
+- 'feature_engineering_day.py' : cleaning, preprocessing and feature engineering for new data
+- 'feature_engineering_trainig.py' : same as feature_engineering_day but used for training data as it includes saving method.
+- 'web_service.py' : Flask web service
+- 'test_web_service.py' : to test web_service
+- 'modelling_day.py' : training, valiate and test the model.
+- 'energy_model_weight.joblib' : final model
+- 'Pipfile, Piffle.lock' : all libraries, including version neccessary for this project
+- 'Dockerfile, compose.yaml' : container set up
 
 
 ## Limitations and next steps
