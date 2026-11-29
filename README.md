@@ -33,6 +33,7 @@ Average precision score is selected to be a main evaluation method because it do
 | Logistic regression (weighted) | 0.853 | 0.600 to 1.000 |
 | Random forest | 0.418 | 0.183 to 0.767 |
 | XGBoost | 0.363 | 0.129 to 0.691 |
+
 The best model among all candiates is Logistic regression. It reaches the highest average precision and smallest confidence interval.
 
 ## How to run
@@ -54,14 +55,14 @@ pipenv run python web_service.py
 
 
 ## Project structure
-feature_engineering_day.py : cleaning, preprocessing and feature engineering for new data
-feature_engineering_trainig.py : same as feature_engineering_day but used for training data as it includes saving method.
-web_service : Flask web service
-test_web_service : to test web_service
-modelling_day.py : training, valiate and test the model.
-energy_model_weight.joblib : final model
-Pipfile, Piffle.lock : all libraries, including version neccessary for this project
-Dockerfile, compose.yaml : container set up
+- feature_engineering_day.py : cleaning, preprocessing and feature engineering for new data
+- feature_engineering_trainig.py : same as feature_engineering_day but used for training data as it includes saving method.
+- web_service : Flask web service
+- test_web_service : to test web_service
+- modelling_day.py : training, valiate and test the model.
+- energy_model_weight.joblib : final model
+- Pipfile, Piffle.lock : all libraries, including version neccessary for this project
+- Dockerfile, compose.yaml : container set up
 
 
 ## Limitations and next steps
@@ -70,18 +71,3 @@ Currently, this project can predict just only a stress day. It will be more usef
 
 
 
-
-
-
-
-
-
-
-
-# energy_stress_day_prediction
-Use energy and weather data to predict a stress day in term of enery consumption
-
-
-
-Summary
-The result shows that linear regression and class weight are the most fit model of this project. They achieve a similar average precision score and CI of 0.9 and 0.595 to 1.000 for linear regression and 0.853 and 0.600 to 1.000 for class weight. Random Forest performs worse in this condition as its score is 0.418 and CI of 0.183 to 0.767. A possible of this negative result could be a small number of features and data as random forest is a complex model and may requries a higher number of those 2 factors to reach its best performance.
